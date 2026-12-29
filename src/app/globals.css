@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --color-brand: #007942;
+  --color-brand-hover: #006637;
+  --color-brand-active: #00542d;
+}
+
+html,
+body {
+  height: 100%;
+  background-color: #ffffff;
+  color: #0d1111;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@keyframes avatarPopNext {
+  0% {
+    opacity: 0.45;
+    transform: translateX(22px) scale(0.86);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+@keyframes avatarPopPrev {
+  0% {
+    opacity: 0.45;
+    transform: translateX(-22px) scale(0.86);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+@keyframes fadeUpSoft {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-avatar-next {
+  animation: avatarPopNext 280ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.animate-avatar-prev {
+  animation: avatarPopPrev 280ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.animate-fade-up {
+  animation: fadeUpSoft 360ms cubic-bezier(0.22, 1, 0.36, 1);
+}
